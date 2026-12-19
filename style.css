@@ -24,8 +24,7 @@ ul { list-style: none; padding: 0; }
 
 h2 { font: 400 32px/1.1 "League Gothic", Impact, sans-serif; color: var(--red); text-transform: uppercase; letter-spacing: .02em; }
 
-.song { max-width: calc(720px + 2 * var(--gutter)); margin-top: 56px; }
-.song h2 { margin-bottom: 16px; text-align: center; }
+.player { max-width: calc(720px + 2 * var(--gutter)); margin-top: 56px; }
 
 .columns { display: grid; gap: 48px; margin-block: 72px; }
 .band { width: 100%; }
