@@ -1,6 +1,7 @@
 /* Christmas single page. Loads after /style.css and takes its greens and paper from the cover */
 :root { --pine: #0d1611; --mint: #d3decf; }
 html, body { background: var(--pine); }
+body { font: 500 19px/1.5 Barlow, "Helvetica Neue", Arial, sans-serif; }
 footer a, .song p a { color: inherit; }
 
 .song { display: grid; gap: 36px; max-width: 1080px; padding-top: 32px; }
