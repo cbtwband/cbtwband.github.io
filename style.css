@@ -1,0 +1,58 @@
+:root {
+  --red: #ea364b;
+  --paper: #f3ede4;
+  --muted: #a39c92;
+  --line: #33302c;
+  --gutter: clamp(20px, 5vw, 64px);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { background: #000; color: var(--paper); -webkit-text-size-adjust: 100%; }
+body { font: 17px/1.5 "Cutive Mono", "Courier New", monospace; overflow-wrap: break-word; }
+img { display: block; max-width: 100%; height: auto; }
+iframe { display: block; border: 0; border-radius: 12px; }
+ul { list-style: none; padding: 0; }
+.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: var(--gutter); }
+
+/* Hero: the wordmark stacks on phones and runs on one line on wider screens */
+.hero { text-align: center; }
+.hero-photo { width: 100%; height: 58vw; max-height: 420px; object-fit: cover; object-position: 64% 50%; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+.hero h1 { display: grid; gap: 10px; padding-inline: var(--gutter); margin-top: -8vw; position: relative; }
+.hero h1 img { width: 100%; }
+.hero p { margin-top: 20px; font-size: clamp(17px, 2vw, 22px); }
+
+h2 { font: 400 32px/1.1 "League Gothic", Impact, sans-serif; color: var(--red); text-transform: uppercase; letter-spacing: .02em; }
+
+.song { max-width: calc(720px + 2 * var(--gutter)); margin-top: 56px; }
+.song h2 { margin-bottom: 16px; text-align: center; }
+
+.columns { display: grid; gap: 48px; margin-block: 72px; }
+.band { width: 100%; }
+.links { display: grid; gap: 40px; }
+.links ul { margin-top: 8px; }
+.links li { border-bottom: 1px solid var(--line); }
+.links a {
+  display: block;
+  padding: 10px 0;
+  font: 400 clamp(38px, 4.2vw, 52px)/1.1 "League Gothic", Impact, sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--paper);
+}
+.links a:hover { color: var(--red); }
+.links a:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+
+.polaroids { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 62%; }
+footer { padding: 32px var(--gutter); text-align: center; font-size: 15px; color: var(--muted); }
+
+@media (min-width: 700px) {
+  .hero-photo { height: auto; max-height: none; }
+  .hero h1 { display: flex; gap: 0; max-width: 1368px; margin: -3vw auto 0; }
+  .hero h1 img:first-child { width: 51.6%; }
+  .hero h1 img:last-child { width: 48.4%; }
+  .polaroids { aspect-ratio: 5 / 2; }
+}
+
+@media (min-width: 800px) {
+  .columns { grid-template-columns: 1.35fr 1fr; gap: clamp(40px, 5vw, 72px); align-items: center; margin-block: 96px; }
+}
