@@ -5,71 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="dark light">
 <title>Elkwood Audio Labs</title>
 <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
-<!-- The band's own recording tools, on one page. Not linked from the site. -->
+<!-- The band's own recording tools. Not linked from the site; the pages themselves ask band members to sign in. -->
+<meta http-equiv="refresh" content="0; url=https://elkwood.chrisbattenandthewoods.com/">
 <style>
-  :root { --bg:#17181b; --ink:#ecece8; --soft:#b9b9b3; --dim:#8d8d88; --line:#33353a; --card:#1f2024; }
-  @media (prefers-color-scheme: light) { :root { --bg:#f6f5f1; --ink:#1c1c1e; --soft:#3a3a3d; --dim:#6d6d70; --line:#cfcdc6; --card:#ffffff; } }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; -webkit-text-size-adjust: 100%; }
-  main { max-width: 980px; margin: 0 auto; padding: 40px 24px 56px; }
-  header { border-bottom: 2px solid var(--ink); padding-bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; }
-  h1 { margin: 0; font-size: clamp(1.45rem, 5.2vw, 2.1rem); letter-spacing: 0.12em; line-height: 1.2; }
-  header span { color: var(--dim); font-size: 0.8rem; letter-spacing: 0.08em; }
-  .lead { color: var(--soft); font-size: 1.05rem; margin: 16px 0 0; max-width: 46em; }
-  h2 { margin: 34px 0 14px; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--dim); }
-  h2 small { display: block; margin-top: 3px; font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 0.85rem; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
-  li { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-  li img { flex: none; width: 52px; height: 52px; border-radius: 12px; }
-  h3 { margin: 0 0 2px; font-size: 1.08rem; }
-  li p { margin: 0; color: var(--soft); font-size: 0.97rem; line-height: 1.45; }
-  .notes { margin-top: 34px; border-top: 1px solid var(--line); padding-top: 18px; display: grid; grid-template-columns: 1fr; gap: 10px 28px; color: var(--soft); font-size: 0.92rem; }
-  .notes p { margin: 0; }
-  .notes b { color: var(--ink); }
-  @media (min-width: 720px) {
-    main { padding: 56px 32px 72px; }
-    ul, .notes { grid-template-columns: 1fr 1fr; }
-    li.wide { grid-column: 1 / -1; }
-    h2 small { display: inline; margin-left: 10px; }
-  }
-  @media print { :root { --bg:#fff; --ink:#000; --soft:#222; --dim:#555; --line:#bbb; --card:#fff; } main { padding: 0; } }
+  html, body { margin: 0; min-height: 100%; background: #17181b; color: #d9d9d4; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 420px; margin: 0 auto; padding: 80px 24px; text-align: center; }
+  a { color: #ecece8; }
 </style>
 </head>
 <body>
 <main>
-<header><h1>ELKWOOD AUDIO LABS</h1><span>VERSION 2.0.0 · WHAT'S IN THE BOX</span></header>
-<p class="lead">Everything the band needs to take a song from the first drum take to a finished master. Seven apps and six plugins for Logic, all in one installer.</p>
-
-<h2>Apps <small>Finder &gt; Go &gt; Home &gt; Applications</small></h2>
-<ul>
-  <li class="wide"><img src="icons/Studio.png" width="52" height="52" alt=""><div><h3>Elkwood Studio</h3><p>The whole job in one app. Drop a folder of stems (or one finished song), pick a Vibe and press Produce: Studio tidies the drums, cleans the stems, mixes and masters. Start here.</p></div></li>
-  <li><img src="icons/Align.png" width="52" height="52" alt=""><div><h3>Elkwood Align</h3><p>Tightens the drummer's hits but keeps the groove. Adds kick, snare and tom samples if you want them, and lets you edit hits by hand.</p></div></li>
-  <li><img src="icons/Prep.png" width="52" height="52" alt=""><div><h3>Elkwood Prep</h3><p>Names, sorts and cleans the tracks from Logic so they are ready to mix. Can also split a finished song into stems.</p></div></li>
-  <li><img src="icons/Mix.png" width="52" height="52" alt=""><div><h3>Elkwood Mix</h3><p>Mixes your stems in one press: the right sound for each instrument, and every volume and pan, in the Vibe you pick.</p></div></li>
-  <li><img src="icons/Master.png" width="52" height="52" alt=""><div><h3>Elkwood Master</h3><p>Turns the finished mix into the release master, for streaming, loud or CD.</p></div></li>
-  <li><img src="icons/Vault.svg" width="52" height="52" alt=""><div><h3>Elkwood Vault</h3><p>The band's Logic projects in one safe place. Check a project out, work on it, check it back in. Sign in with your Vault email and password.</p></div></li>
-  <li><img src="icons/Stream.png" width="52" height="52" alt=""><div><h3>Elkwood Stream Video</h3><p>The pictures and talk-back side of Stream: see each other and talk while one of you plays a Logic session to the band.</p></div></li>
-</ul>
-
-<h2>Plugins for Logic <small>Audio FX &gt; Audio Units &gt; Elkwood Audio Labs</small></h2>
-<ul>
-  <li><img src="icons/Mix.png" width="52" height="52" alt=""><div><h3>Mix Channel</h3><p>A full channel strip for any track except vocals. Pick the Vibe, press play, and Auto Mix sets it up for that instrument.</p></div></li>
-  <li><img src="icons/Vocal.png" width="52" height="52" alt=""><div><h3>Vocal</h3><p>The whole vocal chain in one plugin: cleans, levels, smooths and adds space. Knows a lead from a double, harmony or backing part.</p></div></li>
-  <li><img src="icons/Master.png" width="52" height="52" alt=""><div><h3>Master</h3><p>The mastering chain, last on the Stereo Out, so you hear the master while you mix.</p></div></li>
-  <li><img src="icons/Tone.png" width="52" height="52" alt=""><div><h3>Tone</h3><p>Polishes a guitar or bass that was recorded through an amp: thicker, clearer, wider.</p></div></li>
-  <li><img src="icons/Amp.png" width="52" height="52" alt=""><div><h3>Amp</h3><p>Guitar and bass amps, cabs and pedals for a track recorded plugged straight in.</p></div></li>
-  <li><img src="icons/Stream.png" width="52" height="52" alt=""><div><h3>Stream</h3><p>Lets the band hear your Logic session live from anywhere. It asks for the band key once: get it from the band.</p></div></li>
-</ul>
-
-<div class="notes">
-  <p><b>One knob first.</b> In most plugins, Amount is the main control: 50 is the sound as intended. The EQ button opens a page for finer changes.</p>
-  <p><b>Nothing is lost.</b> Your original tracks are never changed, and updates install by themselves once the apps and Logic are closed.</p>
-  <p><b>Point at anything.</b> Quick Help says what a control does, and each app has its steps under Help.</p>
-  <p><b>Something off?</b> Tell the band which app or plugin, which song, and what happened. A screenshot helps (Shift+Cmd+4).</p>
-</div>
+  <p>Opening Elkwood Audio Labs.</p>
+  <p><a href="https://elkwood.chrisbattenandthewoods.com/">Tap here if it does not open</a></p>
 </main>
 </body>
 </html>
